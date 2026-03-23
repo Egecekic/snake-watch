@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Yılan</string>
+    <string name="score_format">Skor: %d</string>
+    <string name="game_over">OYUN BİTTİ</string>
+    <string name="direction_format">Yön: %s</string>
+    <string name="instructions">Döner çerçeve ile kontrol et</string>
+</resources>
